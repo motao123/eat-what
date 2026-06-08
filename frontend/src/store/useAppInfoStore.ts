@@ -11,7 +11,7 @@ interface AppInfoState {
 const APP_NAME_KEY = "ninimenu_app_name"
 
 function getStoredName(): string {
-  return localStorage.getItem(APP_NAME_KEY) || "NiniMenu"
+  return localStorage.getItem(APP_NAME_KEY) || "Eat What"
 }
 
 export const useAppInfoStore = create<AppInfoState>((set) => ({

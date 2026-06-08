@@ -1,4 +1,4 @@
-# NiniMenu 开发指南
+# Eat What 开发指南
 
 ## 环境要求
 
@@ -190,7 +190,7 @@ uv run python scripts/compress_upload_images.py --input-dir output/uploads --aut
 ## 项目结构
 
 ```
-NiniMenu/
+eat-what/
 ├── backend/                    # Go 后端
 │   ├── cmd/
 │   │   ├── server/main.go      # 服务入口

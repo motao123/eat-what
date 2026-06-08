@@ -22,7 +22,7 @@ func main() {
 	r := gin.Default()
 	routes.Setup(r)
 
-	fmt.Printf("NiniMenu 启动成功！访问 http://localhost:%s\n", config.C.Port)
+	fmt.Printf("Eat What 启动成功！访问 http://localhost:%s\n", config.C.Port)
 	if err := r.Run(":" + config.C.Port); err != nil {
 		panic(fmt.Sprintf("启动失败: %v", err))
 	}

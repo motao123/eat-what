@@ -207,7 +207,7 @@ func DeleteAchievement(c *gin.Context) {
 
 func GetAppInfo(c *gin.Context) {
 	var setting models.Setting
-	appName := "NiniMenu"
+	appName := "Eat What"
 	if err := database.DB.Where("`key` = ?", "app_name").First(&setting).Error; err == nil {
 		if v := strings.TrimSpace(setting.Value); v != "" {
 			appName = v

@@ -4,7 +4,7 @@ setlocal enabledelayedexpansion
 cd /d "%~dp0"
 
 echo ============================================
-echo   NiniMenu Build Script (Linux amd64)
+echo   Eat What Build Script (Linux amd64)
 echo ============================================
 echo.
 
